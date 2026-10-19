@@ -1,35 +1,32 @@
 # Ramez Khalil
 
-**Computer Information Systems student · Cal Poly Pomona · Expected graduation: December 2026**  
-**Interests:** IT support, infrastructure, networking, security fundamentals, and business systems
+**Computer Information Systems senior at Cal Poly Pomona · Expected graduation: December 2026**  
+**Seeking:** IT support, help desk, desktop support, application support, and IT operations opportunities.
 
-I have two years of **consumer-facing technical support and device-repair experience**, including diagnosing Windows/macOS, software, connectivity, peripheral, and hardware problems. Alongside that experience, I use academic projects and a self-directed HomeLab to build and document technical skills.
+I bring **two years of consumer-facing technical support and device-repair experience**: diagnosing Windows/macOS and device issues, repairing hardware, configuring software and drivers, validating fixes, maintaining service records, and explaining solutions to customers. I build on that foundation through academic work and a **self-directed, AI-guided HomeLab**—not enterprise production experience.
 
-My current career focus is **help desk, desktop support, technical support, application support, and IT operations**. Networking, systems administration, and security are areas I am developing through coursework and lab practice.
+## Start with these projects
 
-## Projects with documented evidence
-
-| Project | What it demonstrates | Evidence and scope |
+| Project | What to review | Scope and evidence |
 | --- | --- | --- |
-| [HomeLab — IT Infrastructure & Security](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab) | Fortinet segmentation and firewall policies; Windows Server Active Directory; controlled SSH attack, hardening, detection, and retest | Self-directed HomeLab work on owned equipment. [Read the SSH retest case study](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/ssh-hardening-and-retest.md). |
-| [SQL Database Coursework](https://github.com/Ramez-Khalil/sql-database-project) | T-SQL queries covering filtering, joins, aggregation, subqueries, and data manipulation | [View the actual query file](https://github.com/Ramez-Khalil/sql-database-project/blob/main/queries.sql). Academic database coursework. |
+| **[IT Infrastructure & Security HomeLab](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab)** | Fortinet network policies, Windows Server AD DS and access controls, DNS troubleshooting, and an authorized SSH hardening/retest exercise. | Personally owned lab equipment; [SSH before/after test](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/ssh-hardening-and-retest.md) and [AD case study](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/active-directory.md). Historical lab validation, not newly rerun here. |
+| **[SQL Database Coursework](https://github.com/Ramez-Khalil/sql-database-project)** | [30 commented T-SQL statements](https://github.com/Ramez-Khalil/sql-database-project/blob/main/queries.sql): joins, grouping, subqueries, views, and DML. | Original query file is available; underlying schema/data and execution results are not published. Academic practice, not a deployed database. |
+| **[Business SQL Reporting Example](https://github.com/Ramez-Khalil/business-sql-analysis)** | Small relational schema, fictitious sample inserts, and four reporting queries. | Source files are included; no benchmark or independently recorded runtime result is claimed. |
 
-Other academic project summaries are being reviewed against original files and screenshots before being presented as runnable applications.
+**Other coursework:** Relational design, Power BI and Power Query, Tableau, Python, Java, C++, Cisco Packet Tracer, and networking fundamentals. Some corresponding repositories contain summaries only; I do not present them as runnable work without original artifacts.
 
 ## Technical foundation
 
-**Professional experience:** end-user troubleshooting, operating-system and application installation, hardware repair, diagnostics, service documentation, inventory coordination, and explaining technical problems to nontechnical customers.
+- **From work:** end-user diagnostics, hardware/software/OS troubleshooting, printing and connectivity, installation and repair, service documentation, inventory coordination, and customer communication.
+- **From coursework:** SQL and database concepts, Python and other programming fundamentals, BI/reporting, subnetting, and simulated network configuration.
+- **From HomeLab:** Windows Server 2025 AD DS and DNS, Group Policy, SMB/NTFS permissions, VirtualBox, FortiGate VLAN/firewall policies, Linux SSH configuration, fail2ban, and controlled retesting. These were guided learning exercises with specific evidence and limitations.
 
-**Academic coursework and projects:** SQL and relational design, Python, Java, C++, Power BI and Power Query, Tableau, Cisco Packet Tracer, TCP/IP fundamentals, and subnetting.
+## Evidence and training
 
-**HomeLab:** Windows Server 2025 Active Directory, basic Group Policy, NTFS/SMB access controls, VirtualBox, Fortinet VLAN/firewall configuration, Linux SSH hardening, fail2ban, and controlled security testing.
+The HomeLab documentation separates **observed tests**, **planned work**, and **unresolved items**. Screenshots and diagrams are subject to privacy review; not every historical claim is independently reproducible from a public file.
 
-**Training:** Cisco Networking Academy — *CCNA: Introduction to Networks* (course completion) · AWS Academy Cloud Foundations.
-
-## How I document work
-
-I distinguish completed work from planned work, include validation where available, and record meaningful limitations and troubleshooting. HomeLab exercises use systems I own or am explicitly authorized to test.
+**Training, not vendor certification:** Cisco Networking Academy *CCNA: Introduction to Networks* course completion; AWS Academy Cloud Foundations training (documentary proof pending). **No official CCNA or AWS certification is claimed.**
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ramez-khalil/) · [GitHub](https://github.com/Ramez-Khalil)
+[LinkedIn](https://www.linkedin.com/in/ramez-khalil/) · [GitHub projects](https://github.com/Ramez-Khalil?tab=repositories)
