@@ -1,32 +1,23 @@
 # Ramez Khalil
 
-**Computer Information Systems senior at Cal Poly Pomona · Expected graduation: December 2026**  
-**Seeking:** IT support, help desk, desktop support, application support, and IT operations opportunities.
+I spent two years in customer-facing technical support and device repair. I diagnosed Windows and macOS problems, replaced hardware, installed drivers and walked customers through the fix. I studied Computer Information Systems at Cal Poly Pomona and am looking for IT support, desktop support and IT operations roles.
 
-I bring **two years of consumer-facing technical support and device-repair experience**: diagnosing Windows/macOS and device issues, repairing hardware, configuring software and drivers, validating fixes, maintaining service records, and explaining solutions to customers. I build on that foundation through academic work and a **self-directed, AI-guided HomeLab**—not enterprise production experience.
+## IT support and infrastructure
 
-## Start with these projects
+In my [home lab](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab), I test what users can actually do after a configuration change. Three cases show how I check the result.
 
-| Project | What to review | Scope and evidence |
-| --- | --- | --- |
-| **[IT Infrastructure & Security HomeLab](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab)** | Fortinet network policies, Windows Server AD DS and access controls, DNS troubleshooting, and an authorized SSH hardening/retest exercise. | Personally owned lab equipment; [SSH before/after test](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/ssh-hardening-and-retest.md) and [AD case study](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/active-directory.md). Historical lab validation, not newly rerun here. |
-| **[SQL Database Coursework](https://github.com/Ramez-Khalil/sql-database-project)** | [30 commented T-SQL statements](https://github.com/Ramez-Khalil/sql-database-project/blob/main/queries.sql): joins, grouping, subqueries, views, and DML. | Original query file is available; underlying schema/data and execution results are not published. Academic practice, not a deployed database. |
-| **[Business SQL Reporting Example](https://github.com/Ramez-Khalil/business-sql-analysis)** | Small relational schema, fictitious sample inserts, and four reporting queries. | Source files are included; no benchmark or independently recorded runtime result is claimed. |
+- **Why can a laptop reach an IP address but fail to open a website?** I traced a DNS failure to a manual setting that overrode DHCP. [Two DNS troubleshooting cases](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/troubleshooting.md)
+- **Who can open a department share?** I signed in as four test users, checked their mapped drives and tried to read another department’s folder. [Drive mapping and access results](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/active-directory.md#department-drive-mapping)
+- **Does device compliance change access to Outlook?** I compared a Windows 11 VM enrolled in Intune with an unregistered host, then checked the Entra sign-in records. [Hybrid identity and Conditional Access](https://github.com/Ramez-Khalil/enterprise-it-cybersecurity-homelab/blob/main/docs/hybrid-identity-intune.md#enforcing-the-pilot-policies)
 
-**Other coursework:** Relational design, Power BI and Power Query, Tableau, Python, Java, C++, Cisco Packet Tracer, and networking fundamentals. Some corresponding repositories contain summaries only; I do not present them as runnable work without original artifacts.
+## Cloud and data projects
 
-## Technical foundation
+| Project | What I checked |
+| --- | --- |
+| [Azure resource governance](https://github.com/Ramez-Khalil/azure-resource-governance) | Both resources matched the allowed regions. Both lacked a Purpose tag. |
+| [MarketHub · SQL Server](https://github.com/Ramez-Khalil/market-hub-sql-server) | How a sale affects inventory and how to preserve the price paid when catalog prices change. |
+| [Customer retention · Python](https://github.com/Ramez-Khalil/bi-analytics-dashboard) | How churn varied by contract and tenure across 7,043 customer records. |
+| [State rankings · Power BI](https://github.com/Ramez-Khalil/state-ranking-powerbi) | How filters change the state counts and rank comparisons in a synthetic dataset. |
+| [Compensation analysis · Excel](https://github.com/Ramez-Khalil/workforce-compensation-analysis) | How to reconcile a dashboard with 747 synthetic employee records. |
 
-- **From work:** end-user diagnostics, hardware/software/OS troubleshooting, printing and connectivity, installation and repair, service documentation, inventory coordination, and customer communication.
-- **From coursework:** SQL and database concepts, Python and other programming fundamentals, BI/reporting, subnetting, and simulated network configuration.
-- **From HomeLab:** Windows Server 2025 AD DS and DNS, Group Policy, SMB/NTFS permissions, VirtualBox, FortiGate VLAN/firewall policies, Linux SSH configuration, fail2ban, and controlled retesting. These were guided learning exercises with specific evidence and limitations.
-
-## Evidence and training
-
-The HomeLab documentation separates **observed tests**, **planned work**, and **unresolved items**. Screenshots and diagrams are subject to privacy review; not every historical claim is independently reproducible from a public file.
-
-**Training, not vendor certification:** Cisco Networking Academy *CCNA: Introduction to Networks* course completion; AWS Academy Cloud Foundations training (documentary proof pending). **No official CCNA or AWS certification is claimed.**
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/ramez-khalil/) · [GitHub projects](https://github.com/Ramez-Khalil?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/ramez-khalil/) · [All repositories](https://github.com/Ramez-Khalil?tab=repositories)
